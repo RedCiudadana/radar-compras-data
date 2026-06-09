@@ -1,0 +1,35 @@
+# Raw data — large files, download separately
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated outputs — produced by scripts and notebooks
+data/output/*
+!data/output/.gitkeep
+
+# Legacy chunk files
+2026-1k.jsonl*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+include/
+*.egg-info/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.jupyter_ystore.db
+
+# uv internal
+.python-version
+
+# OS / editor
+.DS_Store
+*:Zone.Identifier
+
+# Large root-level data files (moved to data/raw/)
+*.jsonl
+*.jsonl.gz
+*.gz

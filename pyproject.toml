@@ -1,0 +1,24 @@
+[project]
+name = "radar-compras-data"
+version = "0.1.0"
+description = "Analysis workspace for Guatemala public procurement data (OCDS / GuateCompras)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3",
+    "numpy>=2.3",
+    "matplotlib>=3.10",
+    "seaborn>=0.13",
+    "jupyterlab>=4.4",
+    "ipywidgets>=8.1",
+    "ijson>=3.5",
+    "requests>=2.33",
+    "openpyxl>=3.1",
+    "ocdskit>=1.6",
+    "ocdsmerge>=0.8",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "nbconvert>=7.17",
+]
